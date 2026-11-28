@@ -90,7 +90,7 @@ class _ResultScreenState extends State<ResultScreen> {
                             value: v / 100,
                             strokeWidth: 12,
                             color: color,
-                            backgroundColor: color.withOpacity(0.15),
+                            backgroundColor: color.withValues(alpha: 0.15),
                           ),
                         ),
                         Text(v.toStringAsFixed(1),

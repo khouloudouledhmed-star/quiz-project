@@ -77,7 +77,7 @@ class _HomeScreenState extends State<HomeScreen> {
             const Text('Catégorie', style: TextStyle(fontWeight: FontWeight.bold)),
             const SizedBox(height: 8),
             DropdownButtonFormField<int>(
-              value: _category,
+              initialValue: _category,
               decoration: const InputDecoration(border: OutlineInputBorder()),
               items: QuizService.categories.entries
                   .map((e) => DropdownMenuItem(value: e.key, child: Text(e.value)))

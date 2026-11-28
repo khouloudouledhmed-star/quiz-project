@@ -20,7 +20,7 @@ Application mobile de quiz : inscription, choix de la catégorie et de la diffic
 | `soap-service/` | Service SOAP CalculScore | JAX-WS, Maven, Java 17 |
 | `rest-api/` | API REST + JWT + Swagger | Spring Boot 3.3.5, H2 |
 | `flutter-app/` | Application mobile | Flutter / Dart |
-| `rapport/` | Rapport de 2 pages | PDF / Word |
+| Racine du projet | Rapport de 2 pages | PDF |
 
 ## Service SOAP (port 8081)
 - WSDL : `http://localhost:8081/ws/score?wsdl` (fichiers `soap-service/CalculScore.wsdl` et `CalculScore_schema.xsd`)
@@ -61,6 +61,6 @@ Application mobile de quiz : inscription, choix de la catégorie et de la diffic
 - Code source (dépôt Git) et ce README
 - `soap-service/CalculScore.wsdl`, `rest-api/openapi.json`
 - Collections de tests SoapUI et Postman
-- Rapport : `rapport/Rapport_Quiz.pdf`
+- Rapport : `Rapport_Quiz.pdf`
 - Démonstration de bout en bout : Flutter, REST, SOAP
 
